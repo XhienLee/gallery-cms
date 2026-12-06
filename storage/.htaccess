@@ -1,0 +1,2 @@
+# Private data. This folder should live outside the web root; this is a second line of defence.
+Require all denied

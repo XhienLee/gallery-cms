@@ -1,0 +1,26 @@
+# Local configuration
+/config.php
+
+# Runtime data
+/storage/*
+!/storage/.htaccess
+/public/media/*
+!/public/media/.htaccess
+
+# Dependencies and tooling
+/vendor/
+/node_modules/
+/.phpunit.cache/
+.phpunit.result.cache
+
+# Design work stays out of this repository
+/design/
+/DESIGN.md
+/PRODUCT.md
+/.impeccable/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
