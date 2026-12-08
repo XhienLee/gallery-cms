@@ -17,15 +17,6 @@ $ogWork = $og_work ?? null;
 $social = $social ?? $settings->socialLinks();
 $email = $settings->get('contact_email');
 
-$dev = [
-    'name' => 'Segn Lee Buslon',
-    'email' => 'segnleebirotbuslon@gmail.com',
-    'links' => [
-        ['facebook', 'Facebook', 'https://www.facebook.com/profile.php?id=61575147784787'],
-        ['github', 'GitHub', 'https://github.com/XhienLee'],
-    ],
-];
-
 $nav = [
     ['/', 'Home'],
     ['/gallery', 'Gallery'],
@@ -33,7 +24,6 @@ $nav = [
 ];
 ?>
 <!doctype html>
-<!-- Built by <?= e($dev['name']) ?> · <?= e($dev['email']) ?><?php foreach ($dev['links'] as [, , $url]): ?> · <?= e($url) ?><?php endforeach ?> -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -119,7 +109,6 @@ $nav = [
       </ul>
     <?php endif ?>
     <p class="copyright">© <?= e(date('Y')) ?> <?= e($owner) ?>. Every piece shown whole.<?php if ($settings->get('privacy') !== ''): ?> <a href="/privacy">Privacy</a><?php endif ?></p>
-    <p class="dev-credit">Site by <?= e($dev['name']) ?><br><a href="mailto:<?= e($dev['email']) ?>"><?= $view::icon('mail', 16) ?><?= e($dev['email']) ?></a><?php foreach ($dev['links'] as [$icon, $label, $url]): ?> · <a href="<?= e($url) ?>" rel="noopener" target="_blank"><?= $view::icon($icon, 16) ?><?= e($label) ?></a><?php endforeach ?></p>
   </div>
 </footer>
 </body>

@@ -102,13 +102,6 @@ final class SeoTest extends TestCase
         $this->assertStringContainsString('href="/about"', $response->body);
     }
 
-    public function testEveryPublicPageCarriesTheDeveloperCredit(): void
-    {
-        $body = $this->get('/')->body;
-        $this->assertMatchesRegularExpression('/^<!doctype html>\n<!-- Built by Ninth Life Labs/', $body);
-        $this->assertStringContainsString('class="dev-credit"', $body);
-    }
-
     public function testBaseUrlIgnoresForgedHostHeaders(): void
     {
         $config = $this->app->config;

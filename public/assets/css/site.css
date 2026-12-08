@@ -86,9 +86,6 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; }
 .social a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
 .copyright { width: 100%; margin: 0; font-size: 0.875rem; color: var(--ink-3); }
-.dev-credit { width: 100%; margin: -8px 0 0; line-height: 1.9; font-size: 0.8125rem; color: var(--ink-3); }
-.dev-credit a { white-space: nowrap; }
-.dev-credit svg { vertical-align: -3px; margin-right: 6px; }
 
 /* Mats */
 
